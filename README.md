@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 📖 Financial Literacy - Documentation
 
 1. Introduction
@@ -122,3 +123,7 @@ Images: Logos, team photos, and background images.
 📌 Improve UI/UX: Enhanced animations and modern design improvements.
 📌 Advanced AI Chatbot: A more interactive chatbot with voice capabilities.
 📌 Database Integration: Save and retrieve past calculations.
+=======
+# Financial-Literacy-Website
+A web application for financial literacy and personal finance management.
+>>>>>>> 0f3acd0b8721757875d8219c7e3fdcfc58c4aaad
